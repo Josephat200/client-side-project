@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Velocity Car Ventures | Orders</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">V</span>
+        <div>
+          <h1>Velocity Car Ventures</h1>
+          <p>Drive the Future, Today.</p>
+        </div>
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="shop.html">Shop (<span data-cart-count>0</span>)</a></li>
+          <li><a href="checkout.html">Checkout</a></li>
+          <li><a class="active" href="orders.html">Orders</a></li>
+          <li><a href="messages.html">Messages</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="directors.html">Directors</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="mainContent" class="section">
+    <div class="container">
+      <section class="card">
+        <h2>Orders Management</h2>
+        <p class="muted">Review submitted orders and update each order status.</p>
+        <p id="ordersFeedback" class="muted small"></p>
+        <div id="ordersAuthGate" class="card submitted-message-item">
+          <p class="muted">Admin access is protected. Click below and enter admin username and password to continue.</p>
+          <button class="btn btn-secondary btn-sm" id="unlockOrdersBtn" type="button">Unlock Orders Admin</button>
+        </div>
+
+        <div id="ordersAdminContent" class="orders-admin-content">
+          <div class="orders-controls">
+            <input id="ordersSearch" type="text" placeholder="Search by order ID, customer name, or email" />
+            <select id="ordersStatusFilter">
+              <option value="all">All Statuses</option>
+              <option value="pending-verification">Pending Verification</option>
+              <option value="confirmed">Confirmed</option>
+              <option value="paid">Paid</option>
+              <option value="shipped">Shipped</option>
+              <option value="completed">Completed</option>
+            </select>
+            <button class="btn btn-secondary btn-sm" id="exportOrdersBtn" type="button">Export CSV</button>
+            <button class="btn btn-secondary btn-sm" id="lockOrdersBtn" type="button">Lock Admin</button>
+          </div>
+
+          <p id="ordersCount" class="muted small">0 orders found</p>
+          <div id="ordersList"></div>
+          <button class="btn btn-secondary btn-sm" id="clearOrdersBtn" type="button">Clear All Orders</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Velocity Car Ventures</h3>
+        <p>Trusted car solutions in Kirinyaga Kutus.</p>
+      </div>
+      <div>
+        <h3>Policies</h3>
+        <p><a href="terms-sale.html">Terms of Sale</a></p>
+        <p><a href="privacy.html">Privacy Policy</a></p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <p><a href="shop.html">Back to Shop</a></p>
+        <p><a href="checkout.html">Checkout</a></p>
+        <p><a href="messages.html">Messages Admin</a></p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>Email: omondijosephat24@gmail.com</p>
+        <p>Phone: 0797670230</p>
+        <p>WhatsApp: <a href="https://wa.me/254797670230" target="_blank" rel="noopener noreferrer">0797670230</a></p>
+        <p>LinkedIn: <a href="mailto:omondijosephat24@gmail.com?subject=LinkedIn%20Inquiry">omondijosephat24@gmail.com</a></p>
+      </div>
+    </div>
+    <div class="container footer-note">© 2026 Velocity Car Ventures. All rights reserved.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

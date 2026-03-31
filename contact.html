@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Velocity Car Ventures | Contact Us</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">V</span>
+        <div>
+          <h1>Velocity Car Ventures</h1>
+          <p>Drive the Future, Today.</p>
+        </div>
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="shop.html">Shop (<span data-cart-count>0</span>)</a></li>
+          <li><a class="active" href="contact.html">Contact Us</a></li>
+          <li><a href="messages.html">Messages</a></li>
+          <li><a href="directors.html">Directors</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="mainContent" class="section">
+    <div class="container contact-grid">
+      <article class="card">
+        <h2>Contact Information</h2>
+        <p><strong>Email:</strong> omondijosephat24@gmail.com</p>
+        <p><strong>Phone:</strong> 0797670230</p>
+        <p><strong>WhatsApp:</strong> <a href="https://wa.me/254797670230" target="_blank" rel="noopener noreferrer">0797670230</a></p>
+        <p><strong>LinkedIn:</strong> <a href="mailto:omondijosephat24@gmail.com?subject=LinkedIn%20Inquiry">omondijosephat24@gmail.com</a></p>
+        <p><strong>Location:</strong> Kirinyaga Kutus</p>
+      </article>
+      <article class="card">
+        <h2>Send Us a Message</h2>
+        <form id="contactForm">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required />
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required />
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+          <button class="btn" type="submit">Submit</button>
+          <p id="formFeedback" class="muted"></p>
+        </form>
+        <h3>Submitted Messages (Admin/Test)</h3>
+        <p class="muted small">Messages are saved in this browser for testing purposes.</p>
+        <label for="messageSearch">Search by Name, Email, or Message</label>
+        <div class="search-row">
+          <input id="messageSearch" name="messageSearch" type="text" placeholder="Type a name, email, or message..." />
+          <button class="btn btn-secondary btn-sm" id="clearMessageSearch" type="button">Clear Search</button>
+        </div>
+        <p id="messageCount" class="muted small">0 messages found</p>
+        <div id="submittedMessages"></div>
+        <button class="btn btn-secondary btn-sm" id="clearSubmittedMessages" type="button">Clear Submitted Messages</button>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Velocity Car Ventures</h3>
+        <p>Trusted car solutions in Kirinyaga Kutus.</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>Email: omondijosephat24@gmail.com</p>
+        <p>Phone: 0797670230</p>
+        <p>WhatsApp: <a href="https://wa.me/254797670230" target="_blank" rel="noopener noreferrer">0797670230</a></p>
+        <p>LinkedIn: <a href="mailto:omondijosephat24@gmail.com?subject=LinkedIn%20Inquiry">omondijosephat24@gmail.com</a></p>
+        <p>Location: Kirinyaga Kutus</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <p><a href="index.html">Home</a></p>
+        <p><a href="about.html">About Us</a></p>
+        <p><a href="gallery.html">Gallery</a></p>
+        <p><a href="shop.html">Shop</a></p>
+        <p><a href="messages.html">Messages Admin</a></p>
+        <p><a href="directors.html">Directors</a></p>
+      </div>
+      <div>
+        <h3>Policies</h3>
+        <p><a href="terms-sale.html">Terms of Sale</a></p>
+        <p><a href="privacy.html">Privacy Policy</a></p>
+      </div>
+    </div>
+    <div class="container footer-note">© 2026 Velocity Car Ventures. All rights reserved.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

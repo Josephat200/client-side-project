@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <rect width="1200" height="700" fill="#166534"/>
+  <text x="50%" y="45%" fill="#f8fafc" font-size="56" font-family="Inter, Arial, sans-serif" text-anchor="middle">Toyota Prius</text>
+  <text x="50%" y="56%" fill="#bbf7d0" font-size="34" font-family="Inter, Arial, sans-serif" text-anchor="middle">2018 • Hybrid</text>
+</svg>

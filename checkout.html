@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Velocity Car Ventures | Checkout</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">V</span>
+        <div>
+          <h1>Velocity Car Ventures</h1>
+          <p>Drive the Future, Today.</p>
+        </div>
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="shop.html">Shop (<span data-cart-count>0</span>)</a></li>
+          <li><a class="active" href="checkout.html">Checkout</a></li>
+          <li><a href="orders.html">Orders</a></li>
+          <li><a href="messages.html">Messages</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="directors.html">Directors</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="mainContent" class="section">
+    <div class="container checkout-layout">
+      <section class="card">
+        <h2>Checkout</h2>
+        <p class="muted">Complete all fields to place your order request.</p>
+        <form id="checkoutForm">
+          <label for="customerName">Full Name</label>
+          <input id="customerName" name="customerName" type="text" required />
+
+          <label for="customerEmail">Email</label>
+          <input id="customerEmail" name="customerEmail" type="email" required />
+
+          <label for="customerPhone">Phone Number</label>
+          <input id="customerPhone" name="customerPhone" type="tel" required />
+
+          <label for="deliveryMode">Delivery Option</label>
+          <select id="deliveryMode" name="deliveryMode" required>
+            <option value="">Select option</option>
+            <option value="Pickup at Kutus">Pickup at Kutus</option>
+            <option value="Dealer arranged delivery">Dealer arranged delivery</option>
+          </select>
+
+          <label for="paymentMode">Preferred Payment Method</label>
+          <select id="paymentMode" name="paymentMode" required>
+            <option value="">Select method</option>
+            <option value="Bank Transfer">Bank Transfer</option>
+            <option value="Card Payment">Card Payment</option>
+            <option value="Mobile Money">Mobile Money</option>
+          </select>
+
+          <label class="checkbox-row">
+            <input id="acceptTerms" name="acceptTerms" type="checkbox" required />
+            <span>I agree to the <a href="terms-sale.html">Terms of Sale</a> and <a href="privacy.html">Privacy Policy</a>.</span>
+          </label>
+
+          <button class="btn" type="submit">Place Order</button>
+          <p id="checkoutResult" class="muted"></p>
+        </form>
+      </section>
+
+      <aside class="card">
+        <h3>Order Summary</h3>
+        <div id="checkoutItems"></div>
+        <p class="cart-subtotal">Total: <strong id="checkoutTotal">KES 0</strong></p>
+        <p class="muted small">Security note: payment confirmation is completed only after sales-team verification.</p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Velocity Car Ventures</h3>
+        <p>Trusted car solutions in Kirinyaga Kutus.</p>
+      </div>
+      <div>
+        <h3>Policies</h3>
+        <p><a href="terms-sale.html">Terms of Sale</a></p>
+        <p><a href="privacy.html">Privacy Policy</a></p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <p><a href="shop.html">Back to Shop</a></p>
+        <p><a href="orders.html">Orders Management</a></p>
+        <p><a href="messages.html">Messages Admin</a></p>
+        <p><a href="contact.html">Contact Support</a></p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>Email: omondijosephat24@gmail.com</p>
+        <p>Phone: 0797670230</p>
+        <p>WhatsApp: <a href="https://wa.me/254797670230" target="_blank" rel="noopener noreferrer">0797670230</a></p>
+        <p>LinkedIn: <a href="mailto:omondijosephat24@gmail.com?subject=LinkedIn%20Inquiry">omondijosephat24@gmail.com</a></p>
+      </div>
+    </div>
+    <div class="container footer-note">© 2026 Velocity Car Ventures. All rights reserved.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
